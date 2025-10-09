@@ -49,3 +49,5 @@ atlassian-ide-plugin.xml
 .vscode/
 
 cached-antora-playbook.yml
+
+framework-docs/node_modules
